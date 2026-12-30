@@ -188,13 +188,13 @@ var CONFIG = {
       '<ul class="done-list"><li>Post link added</li><li>Liked on X</li><li>Followed ' + HANDLE_AT + '</li></ul>' +
       '<p class="hint" style="margin-top:13px">How to claim the free month:</p>' +
       '<ol class="how">' +
-        '<li><span>Open the <a href="' + esc(OFFER_URL) + '" target="_blank" rel="noopener noreferrer">official trial page</a> and sign in, or create a free ChatGPT account.</span></li>' +
-        '<li><span>On the ChatGPT Plus card, look for <b>Claim free offer</b>. If you only see the regular price, your account isn\'t eligible — don\'t pay.</span></li>' +
+        '<li><span>Open the <a href="' + esc(OFFER_URL) + '" target="_blank" rel="noopener noreferrer">official trial page</a> and sign in, or create a free OpenAI account.</span></li>' +
+        '<li><span>On the Plus plan card, look for <b>Claim free offer</b>. If you only see the regular price, your account isn\'t eligible — don\'t pay.</span></li>' +
         '<li><span>If eligible, confirm checkout shows <b>$0</b> for the first month, add a card, and claim. Cancel at least 24 hours before renewal if you only want the free month.</span></li>' +
       '</ol>' +
       '<a class="btn" id="open" href="' + esc(OFFER_URL) + '" target="_blank" rel="noopener noreferrer">Claim your free month ' + ARROW_ICON + '</a>' +
       '<div class="copyrow"><code>' + esc(OFFER_URL) + '</code><button class="copybtn" id="copy" type="button">Copy</button></div>' +
-      '<div class="fine"><b>Good to know:</b> This is a targeted offer — OpenAI decides which accounts and regions qualify, so you may not see “Claim free offer.” A valid card is required. If eligible, the first 30 days cost $0, then it auto-renews at the regular Plus price (US $20/month shown above; local prices and tax vary). Cancel at least 24 hours before renewal to avoid the charge. Not eligible? ChatGPT Free at <a href="' + FREE_URL + '" target="_blank" rel="noopener noreferrer">chatgpt.com</a> is still $0 and needs no card. There is no individual “OpenAI Premium” plan. Offer terms and prices may change. <a href="' + PRICING_URL + '" target="_blank" rel="noopener noreferrer">See OpenAI\'s pricing ↗</a></div>' +
+      '<div class="fine"><b>Good to know:</b> This is a targeted offer — OpenAI decides which accounts and regions qualify, so you may not see “Claim free offer.” A valid card is required. If eligible, the first 30 days cost $0, then it auto-renews at the regular Plus price (US $20/month shown above; local prices and tax vary). Cancel at least 24 hours before renewal to avoid the charge. Not eligible? OpenAI\'s free plan at <a href="' + FREE_URL + '" target="_blank" rel="noopener noreferrer">chatgpt.com</a> is still $0 and needs no card. There is no individual “OpenAI Premium” plan. Offer terms and prices may change. <a href="' + PRICING_URL + '" target="_blank" rel="noopener noreferrer">See OpenAI\'s pricing ↗</a></div>' +
       '<div class="row2"><button class="link" id="reset" type="button">Start over</button><span class="tiny">No login on this page</span></div>' +
     '</div>';
   }
