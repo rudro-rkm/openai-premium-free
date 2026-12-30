@@ -116,28 +116,6 @@ h1 em{
 
 /* ── Hero art ───────────────────────────────────────────────────────────── */
 .art{position:relative;width:100%;max-width:520px;min-height:460px;margin-left:auto;margin-right:auto;isolation:isolate}
-.halo,.orb,.ring{position:absolute;left:50%;top:48%}
-.halo{
-  width:min(68vw,330px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);z-index:-2;
-  background:conic-gradient(from 0deg,#b6ffdc,#38bdf8,#818cf8,#c084fc,#5eead4,#b6ffdc);
-  filter:blur(48px);opacity:.42;animation:spin 18s linear infinite;
-}
-.orb{
-  width:min(64vw,292px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);z-index:-1;
-  background:radial-gradient(circle at 32% 26%,rgba(94,234,212,.38),transparent 46%),linear-gradient(155deg,#102a28 0%,#09161c 46%,#14152b 100%);
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),inset 0 0 50px rgba(0,0,0,.8),0 40px 100px -30px rgba(45,212,191,.45);
-}
-.orb::before{
-  content:"";position:absolute;inset:-1px;border-radius:50%;padding:1px;
-  background:conic-gradient(from 210deg,transparent 0 10%,rgba(182,255,220,.75) 22%,transparent 38% 55%,rgba(129,140,248,.7) 70%,transparent 86%);
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
-  -webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;
-}
-.ring{border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:-1}
-.ring.r1{width:min(calc(100vw - 70px),382px);aspect-ratio:1;border:1px solid rgba(255,255,255,.09)}
-.ring.r2{width:min(calc(100vw - 20px),484px);aspect-ratio:1;border:1px dashed rgba(255,255,255,.11);animation:spin 60s linear infinite}
-@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
-
 .chat-card{
   position:absolute;left:50%;top:50%;z-index:2;width:min(78vw,286px);padding:14px;border-radius:24px;
   transform:translate(-50%,-50%) rotate(-2.2deg);border:1px solid transparent;
@@ -345,7 +323,6 @@ footer a{color:#c7dbd4;font-weight:600;text-underline-offset:3px}
 @media (max-width:880px){
   .hero{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:22px}
   .art{order:-1;min-height:430px;margin-top:-6px}
-  .halo,.orb,.ring{top:47%}
   .chat-card{top:49%;width:min(78vw,270px)}
   .sticker{top:2px;right:max(0px,calc(50% - 155px))}
   .wave{bottom:2px}
